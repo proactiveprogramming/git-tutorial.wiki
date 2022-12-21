@@ -1,5 +1,15 @@
 The following is an example of the commands to use with git-flow
 
+## Git Flow Branch Names
+* Production release: [main]
+* Development release: [dev]
+* Feature branch: [feature/]
+* Bugfix: [bugfix/]
+* Hotfix branch: [hotfix/]
+* support branch: [client/]
+* version: [v]
+
+## Git Flow Commands
 <pre>
 $ git flow init
 
@@ -15,18 +25,10 @@ $ git flow release finish '0.1.0'           # Merge the changes in "release/
 $ git flow hotfix start hotfix_branch       # Create a hotfix branch named "hotfix_branch"
 $ git flow hotfix finish hotfix_branch      # Merge the changes in "hotfix_branch" into "develop" and "main"
 
+$ git flow client start hotfix_branch       # Create a hotfix branch named "hotfix_branch"
+$ git flow client finish hotfix_branch      # Merge the changes in "hotfix_branch" into "develop" and "main"
+
 </pre>
-
-Branch names:
-* Production release: [main]
-* Development release: [dev]
-* Feature branch: [feature/]
-* Bugfix: [bugfix/]
-* Hotfix branch: [hotfix/]
-* support branch: [client/]
-* version: [v]
-
-== Git Flow ==
 
 <pre>
 $ git flow init
