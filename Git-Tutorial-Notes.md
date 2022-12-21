@@ -1,5 +1,9 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/2/29/Git-Logo-2Color.png) 
 
+## References
+* Video Tutoria: https://www.youtube.com/watch?v=tRZGeaHPoaw
+* Example files from the video tutorial: https://onedrive.live.com/?authkey=%21AJdw967%5FoljMamM&id=B09F9559F6A16B6C%2178117&cid=B09F9559F6A16B6C
+
 ## Initialize a project and git status
 It is assumed by this point, you have already downloaded some example files (or created at least the README.md file).
 
