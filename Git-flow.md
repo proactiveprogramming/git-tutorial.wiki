@@ -2,10 +2,16 @@ The following is an example of the commands to use with git-flow
 
 <pre>
 $ git flow init
+
 $ git flow feature start feature_branch     # Create a new branch named "feature_branch"
 $ git flow feature finish feature_branch    # Merge the changes in "feature_branch" into "develop"
+
+$ git flow bugfix start feature_branch     # Create a new branch named "feature_branch"
+$ git flow bugfix finish feature_branch    # Merge the changes in "feature_branch" into "develop"
+
 $ git flow release start 0.1.0              # Create a release branch with version v0.1.0
 $ git flow release finish '0.1.0'           # Merge the changes in "release/0.1.0" into "main"
+
 $ git flow hotfix start hotfix_branch       # Create a hotfix branch named "hotfix_branch"
 $ git flow hotfix finish hotfix_branch      # Merge the changes in "hotfix_branch" into "develop" and "main"
 
@@ -13,13 +19,12 @@ $ git flow hotfix finish hotfix_branch      # Merge the changes in "hotfix_
 
 Branch names:
 * Production release: [main]
-* Development release: [develop]
+* Development release: [dev]
 * Feature branch: [feature/]
-* Release branch: [release/]
-* Hotfix branch: [hotfix/]
-* support branch: [support/]
-* version: []
 * Bugfix: [bugfix/]
+* Hotfix branch: [hotfix/]
+* support branch: [client/]
+* version: [v]
 
 == Git Flow ==
 
