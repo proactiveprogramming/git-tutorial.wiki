@@ -3,6 +3,10 @@
 # Git Tutorial Notes
 These are my personal notes of what git commands I used.  It is designed for future reference purposes for myself.  They have not been generalized for general use.
 
+<div>
+$ git config --global core.editor "kate"         # Set the default editor to "kate" for git
+</div>
+
 ## Initialize a project and git status
 It is assumed by this point, you have already downloaded some example files (or created at least the README.md file).
 
@@ -457,11 +461,12 @@ $ git remote -v          # See if any remote repositories are associated with th
 $ git remote remove origin   # removes online repository associated with "origin" (default name used for remote repositories)
 $ git remote add origin https://github.com/ilovegit/git-tutorial
 
-$ git push -u origin main
+$ git push -u origin main     # only pushes your "main" branch, even if you have other branches.
 # At this point you will see two prompts:
 # username (GitHub username)
 # password (GitHub token for your repository, not your github password).
 
+$ git push -all         # pushes all branches to origin (github)
 </pre>
 
 Now your local github is in synch with your remote repository.  If you did things manually through the GUI (for example, updating your
@@ -472,6 +477,38 @@ But these tutorial notes are not going to go into details about fixing that.
 In your local git configuration settings, the "user.email" should match your email that you have on github.  
 
 The "user.name" does not need to match.
+
+## Installing gh and hub on Linux (Ubuntu)
+<pre>
+# Install gh on Ubuntu
+$ type -p curl >/dev/null || sudo apt install curl -y
+$ curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg | sudo dd of=/usr/share/keyrings/githubcli-archive-keyring.gpg \
+&& sudo chmod go+r /usr/share/keyrings/githubcli-archive-keyring.gpg \
+&& echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/githubcli-archive-keyring.gpg] https://cli.github.com/packages stable main" | sudo tee /etc/apt/sources.list.d/github-cli.list > /dev/null \
+&& sudo apt update \
+&& sudo apt install gh -y
+
+$ sudo apt update
+$ sudo apt install gh
+
+# Install hub on Ubuntu, 10 year old wrapper of git
+$ sudo add-apt-repository ppa:cpick/hub
+$ sudo apt update
+$ sudo apt install hub
+
+</pre>
+
+The CLI command "hub" was written 10 years ago, and it is a wrapper for "git".
+
+The CLI command "gh" is the more recently developed application and currently maintained by github.
+
+## Examples of gh commands
+<pre>
+$ gh help         # Displays help, obviously
+$ gh auth login   # Authenticate your github login credentials.
+                  # Follow the prompts.  Token will require permissions "repo", "read:org", "workflow"
+</pre>
+
 
 ## Working with files
 
