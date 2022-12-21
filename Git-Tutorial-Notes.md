@@ -1,11 +1,5 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/2/29/Git-Logo-2Color.png) 
 
-These are my personal notes of what git commands I used.  It is designed for future reference purposes for myself.  They have not been generalized for general use.
-
-<pre>
-$ git config --global core.editor "kate"         # Set the default editor to "kate" for git
-</pre>
-
 ## Initialize a project and git status
 It is assumed by this point, you have already downloaded some example files (or created at least the README.md file).
 
