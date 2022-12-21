@@ -456,7 +456,22 @@ You will now see instructions for two options:
 $ git remote -v          # See if any remote repositories are associated with this local repository.
 $ git remote remove origin   # removes online repository associated with "origin" (default name used for remote repositories)
 $ git remote add origin https://github.com/ilovegit/git-tutorial
+
+$ git push -u origin main
+# At this point you will see two prompts:
+# username (GitHub username)
+# password (GitHub token for your repository, not your github password).
+
 </pre>
+
+Now your local github is in synch with your remote repository.  If you did things manually through the GUI (for example, updating your
+README.md file, it will give you an error, because the files do not match (there were changes at both the local and the remote locations).
+
+But these tutorial notes are not going to go into details about fixing that.
+
+In your local git configuration settings, the "user.email" should match your email that you have on github.  
+
+The "user.name" does not need to match.
 
 ## Working with files
 
