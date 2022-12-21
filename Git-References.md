@@ -1,9 +1,9 @@
 The following are important references for Git.
 
-==Video References==
+## Video References
 * https://github.com/nvie/gitflow/wiki
 
-==Source File References==
+## Source File References
 
-==Url References==
+## Url References
 
