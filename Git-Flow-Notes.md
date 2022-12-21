@@ -1,3 +1,5 @@
+![](https://thanos.savoirguinee.com/content/images/size/w2000/2021/03/gitflow.png) 
+
 The following is an example of the commands to use with git-flow
 
 ## Git Flow Branch Names
