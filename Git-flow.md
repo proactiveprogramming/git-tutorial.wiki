@@ -33,29 +33,29 @@ $ git flow client finish hotfix_branch      # Merge the changes in "hotfix_
 <pre>
 $ git flow init
 
-$ git flow feature start <name>
-$ git flow feature finish <name>
-$ git flow feature publish <name>
-$ git flow feature pull <name>
+$ git flow feature start [name]
+$ git flow feature finish [name]
+$ git flow feature publish [name]
+$ git flow feature pull [name]
 
-$ git flow bugfix start <name>
-$ git flow bugfix finish <name>
-$ git flow bugfix publish <name>
-$ git flow bugfix pull <name>
+$ git flow bugfix start [name]
+$ git flow bugfix finish [name]
+$ git flow bugfix publish [name]
+$ git flow bugfix pull [name]
 
-$ git flow release start <name>
-$ git flow release finish <name>
-$ git flow release publish <name>
-$ git flow release pull <name>
+$ git flow release start [name]
+$ git flow release finish [name]
+$ git flow release publish [name]
+$ git flow release pull [name]
 
-$ git flow hotfix start <name>
-$ git flow hotfix finish <name>
-$ git flow hotfix publish <name>
-$ git flow hotfix pull <name>
+$ git flow hotfix start [name]
+$ git flow hotfix finish [name]
+$ git flow hotfix publish [name]
+$ git flow hotfix pull [name]
 
-$ git flow client start <name>
-$ git flow client finish <name>
-$ git flow client publish <name>
-$ git flow client pull <name>
+$ git flow client start [name]
+$ git flow client finish [name]
+$ git flow client publish [name]
+$ git flow client pull [name]
 
 </pre>
