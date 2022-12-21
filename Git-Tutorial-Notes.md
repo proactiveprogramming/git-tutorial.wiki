@@ -510,45 +510,17 @@ $ gh auth login   # Authenticate your github login credentials.
 </pre>
 
 
-## Working with files
-
+## Create an official release
 <pre>
+# select "create a new release" on the right side of your repository area.
+# Choose a tag: "v1.0.0" (we do not need the word 'release')
+# Click on "publish Release"
+# We now have v1.0.0 available for download.
+# Users can now download the offical release in .zip or .gz format (zip or tar)
 
-</pre>
+$ git fetch          # Gets the modified code from "origin" (github) and places it in our local "git"
+$ git merge          # Merged the changes from "origin" into our local "git"
 
-## Edit repo details
-
-<pre>
-
-</pre>
-
-## Issues
-
-<pre>
-
-</pre>
-
-## Pull requests
-
-<pre>
-
-</pre>
-
-## Actions, Projects, Wiki, Security, Insights, Settings
-
-<pre>
-
-</pre>
-
-## Releases
-
-<pre>
-
-</pre>
-
-## Fetch and pull
-
-<pre>
-
+$ git pull           # This combines the above two commands.
 </pre>
 
