@@ -1,6 +1,6 @@
 The following is an example of the commands to use with git-flow
 
-<div>
+<pre>
 $ git flow init
 $ git flow feature start feature_branch     # Create a new branch named "feature_branch"
 $ git flow feature finish feature_branch    # Merge the changes in "feature_branch" into "develop"
@@ -9,7 +9,7 @@ $ git flow release finish '0.1.0'           # Merge the changes in "release/
 $ git flow hotfix start hotfix_branch       # Create a hotfix branch named "hotfix_branch"
 $ git flow hotfix finish hotfix_branch      # Merge the changes in "hotfix_branch" into "develop" and "main"
 
-</div>
+</pre>
 
 Branch names:
 * Production release: [main]
