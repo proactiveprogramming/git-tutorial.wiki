@@ -229,10 +229,10 @@ $ git more secret-recipe.htm  # We see our changes (temp is now 375 and not 500)
 </pre>
 
 ## Delete branch
-# At this point, the changes have been merged.  The tutorial says we can now delete this branch, but 
-# from my experience, the branch should not be deleted until it has been regression tested (to make sure that nothing)
-# that was changed in "main" affected your fix and nothing in your fix, broke something in main.  But that is just being 
-# extra careful.
+At this point, the changes have been merged.  The tutorial says we can now delete this branch, but 
+from my experience, the branch should not be deleted until it has been regression tested (to make sure that nothing)
+that was changed in "main" affected your fix and nothing in your fix, broke something in main.  But that is just being 
+extra careful.
 
 <pre>
 $ git branch                   # You will see two branches,"main" and "FixTemp"
