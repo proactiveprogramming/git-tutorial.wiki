@@ -209,13 +209,13 @@ $ git branch                   # Shows both branches and "FixTemp" is the curren
 At this point, the files we see in the Working Directory are the files from the "FixTemp" branch, which at this point is 
 exactly the same as what is in "main" (since we have currently not done any changes to any files).
 
-<div>
+<pre>
 $ vim secret-recipe.htm
 $ git status                   # See "secret-recipe.htm" has been modified.
 $ more secret-recipe.htm       # We see temp is 375
 $ git switch main
 $ more secret-recipe.htm       # We see temp is still 500
-</div>
+</pre>
 
 Now we need to merge the changes from FixTemp into the main branch.
 
