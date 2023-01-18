@@ -5,8 +5,8 @@ Major commands that are needed to get started with Git.  There are obviously a l
 
 ## Installation of Git
 1. Install the most recent version of Git v 1.39 (as of December 2022) 
-2. Copy [git-prompt.sh](https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh) to your home directory <code>~/.git-prompt.sh</code>.
-3. Call the <code>~/.git-prompt.sh</code> from your <code>~/.bashrc</code> file.  See instructions inside of the <code>git-prompt.sh</code> file.
+2. Copy [git-prompt.sh](https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh) to your home directory <code> ~/.git-prompt.sh </code>.
+3. Call the <code> ~/.git-prompt.sh </code> from your <code> ~/.bashrc </code> file.  See instructions inside of the <code>git-prompt.sh</code> file.
 
 <pre>
 $ sudo add-apt-repository ppa:git-core/ppa
