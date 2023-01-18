@@ -40,3 +40,27 @@ $ touch .gitignore
 </pre>
 
 In the code part of this tutorial, there are a few files you can work with.  Just download them and move them into the project directory that you want to be controlled by Git. 
+
+## Push local repo to GitHub
+
+<pre>
+$ git remote -v          # See if any remote repositories are associated with this local repository.
+$ git remote remove origin   # removes online repository associated with "origin" (default name used for remote repositories)
+$ git remote add origin https://github.com/ilovegit/git-tutorial
+
+$ git push -u origin main     # only pushes your "main" branch, even if you have other branches.
+# At this point you will see two prompts:
+# username (GitHub username)
+# password (GitHub token for your repository, not your github password).
+
+$ git push -all         # pushes all branches to origin (github)
+</pre>
+
+Now your local github is in synch with your remote repository.  If you did things manually through the GUI (for example, updating your
+README.md file, it will give you an error, because the files do not match (there were changes at both the local and the remote locations).
+
+But these tutorial notes are not going to go into details about fixing that.
+
+In your local git configuration settings, the "user.email" should match your email that you have on github.  
+
+The "user.name" does not need to match.
